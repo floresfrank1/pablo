@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f8f8f8;
+}
+
+#puzzle {
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+
+.piece {
+  width: 100px;
+  height: 100px;
+  background-image: url("image.jpg");
+  background-size: 400px 400px;
+  cursor: grab;
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  font-size: 1.5em;
+  color: #e63946;
+  margin-top: 20px;
+}
